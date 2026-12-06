@@ -182,4 +182,3 @@ document.querySelectorAll('a[href^="#"]').forEach(function (link) {
 window.addEventListener("load", function () {
     console.log("Bholenath Restaurant website loaded successfully!");
 });
-          
